@@ -47,7 +47,7 @@ jobs:
           persist-credentials: false
 
       # The workflow token posts the comments, so the Factory Droid GitHub App is not needed.
-      - uses: Factory-AI/droid-action@260eac443df653198ed70e9ea9d32980cfabde23 # v13
+      - uses: Factory-AI/droid-action@035954f0d86a72304d87a75a8625aa34699e1274 # v14
         with:
           factory_api_key: ${{ secrets.FACTORY_API_KEY }}
           github_token: ${{ github.token }}
